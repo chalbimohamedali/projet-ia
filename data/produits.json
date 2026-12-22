@@ -1,0 +1,7 @@
+[
+  {"nom": "Cahier", "prix": 4.5},
+  {"nom": "Stylo", "prix": 1.2},
+  {"nom": "Cartable", "prix": 45.0},
+  {"nom": "Calculatrice", "prix": 32.0},
+  {"nom": "Règle", "prix": 2.0}
+]
